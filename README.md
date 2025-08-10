@@ -157,3 +157,7 @@ docker build -t auth-system .
 # Запуск контейнера
 docker run -p 8000:8000 auth-system
 ```
+<img width="1851" height="967" alt="Снимок экрана 2025-08-10 160557" src="https://github.com/user-attachments/assets/85109c8e-e3df-425e-b959-f0e3e95bc200" />
+<img width="1847" height="973" alt="успешнывй вход" src="https://github.com/user-attachments/assets/78a3a602-e2e6-4626-ac52-d42350148aa8" />
+<img width="1845" height="961" alt="форма регистрации" src="https://github.com/user-attachments/assets/460e48de-d10a-4021-b83f-365c39ddd841" />
+<img width="1817" height="965" alt="Форма_входа" src="https://github.com/user-attachments/assets/ca8ea8f2-4f6d-48f2-975e-ecc915716789" />
